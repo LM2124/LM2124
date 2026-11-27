@@ -13,5 +13,3 @@ Full-stack development with **TypeScript** (`React`, `Next.js`, `Vue`), **Python
 - **Web & Mobile:** React, Next.js, Vue, React Native (Expo), Tailwind CSS
 - **Backend & Infra:** FastAPI, Node.js, Redis, PostgreSQL/Supabase, SQLite, Docker, Nginx, Linux
 - **AI, Computer Vision & Low-Level:** PyTorch, LoRA, YOLO11, SegFormer, OpenCV, Ghidra, JADX, dnSpyEx, HarmonyX
-
-[LinkedIn](https://www.linkedin.com/in/lucasmoreno7/)
