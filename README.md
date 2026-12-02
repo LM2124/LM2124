@@ -1,5 +1,5 @@
 Software Engineer (São Paulo, Brazil), B.Sc. in Software Engineering at FIAP (2026).  
-Full-stack development with **TypeScript** (`React`, `Next.js`, `Vue`), **Python** (`FastAPI`, `PyTorch`), **Docker**, and **Redis**, plus occasional reverse-engineering and game-modding side projects (`Ghidra`, `JADX`, `HarmonyX`).
+Full-stack development with TypeScript (`React`, `Next.js`, `Vue`), Python (`FastAPI`, `PyTorch`), Docker, and Redis, plus occasional reverse-engineering and game-modding side projects (`Ghidra`, `JADX`, `HarmonyX`).
 
 #### Selected Public Work
 - **[ArborGrid SP](https://github.com/LM2124/Fiap-2026-GS2-CitizenTech-Projeto-Arborgrid)**: Urban tree and power-line risk prioritization platform combining municipal data, weather forecasts, in-browser Computer Vision (`SegFormer-B2` ONNX INT8), and a RAG + LoRA assistant (`FastAPI`, `React`, `GCP`).
